@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechPro SaaS - Landing Page</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <h1>TechPro</h1>
+  <ul>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <button onclick="toggleTheme()">Theme</button>
+</nav>
+
+<section class="hero" data-aos="fade-up">
+  <h2>Revolutionize Your Workflow with TechPro</h2>
+  <p>Our SaaS platform helps you automate tasks, boost productivity, and stay ahead with cutting-edge features tailored for your business.</p>
+  <a href="#pricing">Get Started</a>
+ 
+</section>
+
+<section id="features" class="features">
+  <div class="feature-card" data-aos="zoom-in">
+    <i class="fa-solid fa-rocket"></i>
+    <h3>Fast Performance</h3>
+    <p>Lightning-speed processing to keep your business moving forward.</p>
+  </div>
+  <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+    <i class="fa-solid fa-lock"></i>
+    <h3>Secure Data</h3>
+    <p>Top-tier encryption to keep your information safe and sound.</p>
+  </div>
+  <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+    <i class="fa-solid fa-cloud"></i>
+    <h3>Cloud Sync</h3>
+    <p>Access your data anytime, anywhere with instant synchronization.</p>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="step" data-aos="fade-up">
+    <h3>1. Sign Up</h3>
+    <p>Create your account in minutes.</p>
+  </div>
+  <div class="step" data-aos="fade-up" data-aos-delay="100">
+    <h3>2. Customize</h3>
+    <p>Tailor your workspace to fit your needs.</p>
+  </div>
+  <div class="step" data-aos="fade-up" data-aos-delay="200">
+    <h3>3. Boost Productivity</h3>
+    <p>Enjoy a faster, smarter workflow.</p>
+  </div>
+</section>
+
+<div class="testimonial-container">
+  <div class="testimonial-card" data-aos="flip-left">
+    <div class="testimonial-header">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Alex J." class="testimonial-avatar">
+      <div class="testimonial-author">
+        <h4>Alex Johnson</h4>
+        <p>CTO, TechSolutions Inc.</p>
+      </div>
+    </div>
+    <div class="testimonial-content">
+      <p>"TechPro transformed the way we work — implementation was effortless, performance is 3x faster, and security features give us complete peace of mind. Our productivity has never been higher."</p>
+       <div class="testimonial-rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="testimonial-card" data-aos="flip-left">
+    <div class="testimonial-header">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah M." class="testimonial-avatar">
+      <div class="testimonial-author">
+        <h4>Sarah Miller</h4>
+        <p>Director of Operations, DataCorp</p>
+      </div>
+    </div>
+    <div class="testimonial-content">
+      <p>"The seamless integration with our existing systems and outstanding 24/7 support made adoption effortless. We've reduced operational costs by 40% while improving output quality."</p>
+       <div class="testimonial-rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="pricing" class="pricing">
+  <div class="price-card" data-aos="fade-up">
+    <h3>Basic</h3>
+    <p class="price">$9/mo</p>
+    <p>✔ Single User<br>✔ Basic Support<br>✔ 5GB Storage</p>
+  </div>
+  <div class="price-card" data-aos="fade-up" data-aos-delay="100">
+    <h3>Pro (Most Popular)</h3>
+    <p class="price">$29/mo</p>
+    <p>✔ Up to 5 Users<br>✔ Priority Support<br>✔ 50GB Storage</p>
+  </div>
+  <div class="price-card" data-aos="fade-up" data-aos-delay="200">
+    <h3>Enterprise</h3>
+    <p class="price">$99/mo</p>
+    <p>✔ Unlimited Users<br>✔ 24/7 Support<br>✔ Unlimited Storage</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <h2 data-aos="fade-up">Frequently Asked Questions</h2>
+  <div class="faq-item" data-aos="fade-right">
+    <h4>Is there a free trial?</h4>
+    <p>Yes, you can try all features free for 14 days.</p>
+  </div>
+  <div class="faq-item" data-aos="fade-right" data-aos-delay="100">
+    <h4>Can I cancel anytime?</h4>
+    <p>Absolutely, there are no contracts.</p>
+  </div>
+</section>
+
+<section class="cta-footer" data-aos="zoom-in">
+  <h2>Join thousands of productive teams</h2>
+  <input type="email" placeholder="Enter your email">
+  <button>Get Started</button>
+</section>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init();
+function toggleTheme() {
+  document.body.classList.toggle('dark-mode');
+}
+</script>
+
+</body>
+</html>
